@@ -1,0 +1,1 @@
+@coderabbitai generate interesting stats about this repository and render them as a table
